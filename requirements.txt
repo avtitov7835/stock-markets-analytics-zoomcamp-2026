@@ -1,0 +1,11 @@
+numpy>=2.0
+pandas>=2.2
+yfinance>=1.8.0
+scikit-learn>=1.8
+pytest>=8
+matplotlib>=3.9
+notebook>=7
+ipykernel>=6
+requests>=2.32
+pytest-cov>=6
+lxml>=5.0
